@@ -1,0 +1,13 @@
+.venv/
+frontend/node_modules/
+frontend/dist/
+data/
+__pycache__/
+*.pyc
+.pytest_tmp/
+backend/pytest-cache-files-*/
+backend/*.egg-info/
+validation_sandbox/
+.agents/
+.impeccable/
+gpt5.txt
